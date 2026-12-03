@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0228-summary-ranges) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0139-word-break](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0097-interleaving-string](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0097-interleaving-string) |
+| [0139-word-break](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0139-word-break) |
 | [0877-stone-game](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0877-stone-game) |
 ## Minimax
 |  |
@@ -113,12 +116,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0097-interleaving-string](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0139-word-break) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0139-word-break) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Vatsalgohel8/Leetcode-solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
